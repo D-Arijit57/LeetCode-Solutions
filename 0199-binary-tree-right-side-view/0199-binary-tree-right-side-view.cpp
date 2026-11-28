@@ -12,6 +12,7 @@
 class Solution {
 public:
     vector<int> rightSideView(TreeNode* root) {
+        // edge case : if the tree is empty
         if(!root) return {};
         // standing at the right side
         // we have to only take the nodes we see from the right side
