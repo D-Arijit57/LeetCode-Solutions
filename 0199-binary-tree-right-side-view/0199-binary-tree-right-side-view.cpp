@@ -25,25 +25,21 @@ public:
         vector<int>ans;
         while(!levels.empty()){
             int levelSize = levels.size();
-            vector<int>currLevel;
             // process the current level and take the last node only
             for(int i = 0 ; i < levelSize ; i++){
                 // process the current level
                 TreeNode* curr = levels.front();
                 levels.pop();
 
-                // if curr is node then only push it
-                if(curr){
-                    currLevel.push_back(curr->val);
-                }
+                // if only it's the last node push it
+                if(i == levelSize - 1) ans.push_back(curr->val);
                 
                 // prepare the next level 
                 // by pushing the next subtree rooted 
                 // at the immediate left and right child
                 if(curr->left) levels.push(curr->left);
                 if(curr->right) levels.push(curr->right);
-            }
-            ans.push_back(currLevel.back());  
+            } 
         }
         return ans;
     }
