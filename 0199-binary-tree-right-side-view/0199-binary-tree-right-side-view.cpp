@@ -42,8 +42,7 @@ public:
                 if(curr->left) levels.push(curr->left);
                 if(curr->right) levels.push(curr->right);
             }
-            ans.push_back(currLevel.back());
-            
+            ans.push_back(currLevel.back());  
         }
         return ans;
     }
