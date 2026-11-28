@@ -217,6 +217,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0146-lru-cache) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [3797-design-spreadsheet](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3797-design-spreadsheet) |
 ## Matrix
 |  |
@@ -425,6 +426,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Tree
 |  |
@@ -456,6 +458,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0572-subtree-of-another-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0951-flip-equivalent-binary-trees](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -516,6 +519,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0572-subtree-of-another-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0951-flip-equivalent-binary-trees](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -580,6 +584,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 ## DP on Trees
 |  |
 | ------- |
@@ -619,4 +624,8 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
