@@ -5,8 +5,9 @@ public:
     // custom comparator 
     struct compare{
         bool operator()(const strong_pair &a, const strong_pair &b) const{
-            // both rows power are same , then the next row survive
+            // if both a and b rows, powers are the same , then the next row survive
             if(a.first == b.first && a.second < b.second){
+                // a has a lower priority than b 
                 return a.second < b.second;
             }
             // if soldiers in row a is lesser than soldier in row b
