@@ -1,51 +1,53 @@
 class Solution {
 public:
-    int countLessEqual(vector<int>&row, int x){
-       int low = 0, high = row.size();
-       // Find the first element > x (upper bound).
-       // Its index equals the number of elements <= x.
-       while(low < high){
-        int mid = low + (high - low) / 2;
-        // if its greater than the mid, we point high to mid eliminating the search space on the right
-        // also because the mid is still an candidate here
-        if(row[mid] > x) high = mid;
-        // when its <= x, move the low just after the smallest or equal element 
-        else low = mid + 1;
-       }
-       // at the end low represents the index of the element > x 
-       // which the count of how many elements are <= x
-       return low;
-    }
+    // each heap node stores the minimum values from sorted array, its row index and col index
+    struct heap_node{
+        int value;
+        int row_index;
+        int col_index;
+    };
+    // custom comparator
+    // since heap_node doesn't have by default maxheap functionality
+    struct compare{
+        bool operator()(const heap_node &a, const heap_node &b) const{  
+            // minHeap, the larger one survives
+            return a.value > b.value;
+        }
+    };
     int kthSmallest(vector<vector<int>>& matrix, int k) {
-        // A value x is large enough to be the kth smallest
-        // if at least k elements are <= x.
-        if(matrix.size() <= 1) return matrix[0][0];
-        int n = matrix.size();
-        // the search space belongs from the minimum element to the maximum element
-        int low = matrix[0][0], high = matrix[n-1][n-1];
-        while(low < high){
-            // mid is the candidate VALUE for the kth smallest element.
-            long long mid = low + (high - low) / 2;
-            // check in total how many elements are smaller or equal to mid (<=)
-        
-            int totalCnt = 0 ;
-           // Every row contributes independently to the total count.
-           // Even if one row is fully <= mid,
-           // later rows may still contain additional elements <= mid.
-            for(auto row : matrix){
-                totalCnt +=  countLessEqual(row, mid);
-            }
-            // if its lesser than k, then its too small for to have atleast k elememts smaller than it
-            if(totalCnt < k){
-                low = mid + 1;
-            }
-            // using the lowerbound property
-            // if its greater than or equal to k then the mid should be smaller
-            else{
-                high = mid;
+        // edge case : if the matrix is empty
+        if(matrix[0].empty()) return -1;
+        int rows = matrix.size();
+        int cols = matrix[0].size();
+        // k way merge + minHeap
+        priority_queue<heap_node, vector<heap_node>, compare>minHeap;
+        // initialize the heap with the first col value of every row
+        for(int row = 0 ; row < rows ; row++){
+            minHeap.push({matrix[row][0],row,0});
+        }
+
+        // extract the elements
+        // while moving forward using the column information
+        // if the number of elements we have extracted is lesser than k
+        // then continue
+        int cnt = 0, ans = 0;
+        while(!minHeap.empty() && cnt < k){
+            auto node = minHeap.top();
+            minHeap.pop();
+
+            ans = node.value;
+            cnt++;
+            if(cnt == k) break;
+            // if there are still columns remaining 
+            // move forward to the next column using the information of col_index
+            if(node.col_index + 1 < cols){
+                minHeap.push({ 
+                matrix[node.row_index][node.col_index + 1], 
+                node.row_index, 
+                node.col_index + 1});   
             }
         }
-        return low;
+        // the front of the array is the answer
+        return ans;
     }
-
 };
