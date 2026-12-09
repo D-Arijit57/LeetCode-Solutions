@@ -18,7 +18,7 @@ public:
     };
     ListNode* mergeKLists(vector<ListNode*>& lists) {
         if(lists.empty()) return nullptr;       
-        int n = lists.size();
+        
         priority_queue<ListNode*, vector<ListNode*>, compare>minHeap;
 
         // initalize the first set of nodes
