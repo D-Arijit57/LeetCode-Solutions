@@ -17,6 +17,7 @@ public:
         }
     };
     ListNode* mergeKLists(vector<ListNode*>& lists) {
+        // k-way merge
         if(lists.empty()) return nullptr;       
         
         priority_queue<ListNode*, vector<ListNode*>, compare>minHeap;
