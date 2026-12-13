@@ -15,6 +15,9 @@
 
  // although keep it in mind that this is a positional indexing scheme
  // not the exact array indexing formula we use
+ // positional indexing convention : 
+ // for a parent index i :
+ // left child : 2 * i, right child : 2 * i + 1
 class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
