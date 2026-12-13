@@ -12,6 +12,9 @@
  // the trick here is to assign indices to the nodes
  // just like an array index
  // e.g right - left + 1
+
+ // although keep it in mind that this is a positional indexing scheme
+ // not the exact array indexing formula we use
 class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
