@@ -1,0 +1,52 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */ 
+ // the trick here is to assign indices to the nodes
+ // just like an array index
+ // e.g right - left + 1
+class Solution {
+public:
+    int widthOfBinaryTree(TreeNode* root) {
+        // edge case : empty tree
+        if(!root) return 0;
+        // bfs 
+        // update if the level width is larger than the max seen
+        queue<pair<TreeNode*, unsigned long long>>levels;
+        // start node of the level 0 .... n end node of the level
+        levels.push({root,0});
+        int maxWidth = 1;
+        while(!levels.empty()){
+            // but levelSize doesn't include null child
+            // so the state "maxWidth" is not valid
+            int levelSize = levels.size();
+
+            unsigned long long firstIndex = levels.front().second;
+            unsigned long long lastIndex = 0;
+
+            for(int i = 0 ; i < levelSize ; i++){
+                TreeNode* curr = levels.front().first;
+                // assign the normalized index
+                unsigned long long index = levels.front().second;
+                // update the last index, as we are moving through the level (horizontally)
+                lastIndex = levels.front().second - firstIndex;
+                levels.pop();
+                // prepare for the next level
+                // child index rules are - 
+                //  left : 2 * i 
+                //  right :  2 * i + 1
+                if(curr->left) levels.push({curr->left, 2 * index});
+                if(curr->right) levels.push({curr->right, 2 * index + 1});
+                }
+                maxWidth = max(maxWidth, (int)(lastIndex + 1));
+            }
+        return maxWidth; 
+    }
+};
