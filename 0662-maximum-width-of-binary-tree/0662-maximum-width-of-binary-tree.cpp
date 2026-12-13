@@ -18,6 +18,9 @@
  // positional indexing convention : 
  // for a parent index i :
  // left child : 2 * i, right child : 2 * i + 1
+ // Why this convention : 
+ // 1. Preserve Conceptual Position : the missing children's position are representated by the gaps in the indices
+ // 2. Normalization:  every left most child starts with 0, keeping the indexing state valid 
 class Solution {
 public:
     int widthOfBinaryTree(TreeNode* root) {
