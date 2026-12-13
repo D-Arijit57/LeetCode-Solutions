@@ -45,6 +45,8 @@ public:
                 if(curr->left) levels.push({curr->left, 2 * index});
                 if(curr->right) levels.push({curr->right, 2 * index + 1});
                 }
+                // we have already go the max index of the level through lastIndex
+                // so we can just do + 1 to get the width
                 maxWidth = max(maxWidth, (int)(lastIndex + 1));
             }
         return maxWidth; 
