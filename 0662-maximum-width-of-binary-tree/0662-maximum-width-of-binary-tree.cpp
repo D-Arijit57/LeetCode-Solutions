@@ -37,22 +37,25 @@ public:
             // so the state "maxWidth" is not valid
             int levelSize = levels.size();
 
+            // first index of the current level
             unsigned long long firstIndex = levels.front().second;
+            // last index of the current level
+            // we would update it while moving towards right 
             unsigned long long lastIndex = 0;
 
             for(int i = 0 ; i < levelSize ; i++){
                 TreeNode* curr = levels.front().first;
                 // assign the normalized index
-                unsigned long long index = levels.front().second;
+                unsigned long long currIndex = levels.front().second;
                 // update the last index, as we are moving through the level (horizontally)
-                lastIndex = levels.front().second - firstIndex;
+                lastIndex = currIndex - firstIndex;
                 levels.pop();
                 // prepare for the next level
                 // child index rules are - 
                 //  left : 2 * i 
                 //  right :  2 * i + 1
-                if(curr->left) levels.push({curr->left, 2 * index});
-                if(curr->right) levels.push({curr->right, 2 * index + 1});
+                if(curr->left) levels.push({curr->left, 2 * currIndex});
+                if(curr->right) levels.push({curr->right, 2 * currIndex + 1});
                 }
                 // we have already go the max index of the level through lastIndex
                 // so we can just do + 1 to get the width
