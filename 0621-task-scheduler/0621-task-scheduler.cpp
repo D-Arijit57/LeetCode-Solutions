@@ -42,13 +42,13 @@ public:
                 // if there are no more tasks left
                 if(!maxHeap.empty()) {
                 // extract the task with the highest occurence
-                auto pair = maxHeap.top();
+                auto curr = maxHeap.top();
                 maxHeap.pop();
                 // decrement its frequency
-                pair.first--;
+                curr.first--;
                 // store if the current task still has occurences left
-                if(pair.first > 0){
-                    used.push_back(pair);
+                if(curr.first > 0){
+                    used.push_back(curr);
                     }
                     // count one interval
                     intervalCnt++;
