@@ -11,6 +11,7 @@ public:
     };
     int leastInterval(vector<char>& tasks, int n) {
         // The most frequent tasks determine the minimum spacing required in the schedule.
+        // that's why we need to prioritize the tasks with maximum occurences
         // so we need a maxHeap
 
         // initialize the map
@@ -54,6 +55,7 @@ public:
                 }
                 else if(!used.empty()){
                     // pending tasks exists : count an idle interval
+                    // since the before n intervals we cannot execute the same task again.
                     intervalCnt++;
                 }
                 // if all the tasks are executed
