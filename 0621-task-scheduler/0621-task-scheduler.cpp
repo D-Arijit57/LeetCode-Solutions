@@ -34,7 +34,7 @@ public:
         while(!maxHeap.empty()){
            used.clear();
 
-            // n + 1 is the cycle boundary for interval
+            // each cycle has atmost n + 1 intervals
             // for example A->B->C->A, n = 2
             // A can be executed again after n + 1 cycle
             for(int i = 0 ; i < n + 1; i++){
