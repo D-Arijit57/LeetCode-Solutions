@@ -44,26 +44,41 @@ public:
                 // extract the task with the highest occurence
                 auto curr = maxHeap.top();
                 maxHeap.pop();
-                // decrement its frequency
+                // we have excuted this task once 
+                // so decrement its frequency
                 curr.first--;
-                // store if the current task still has occurences left
+                // store if the current task still has occurences left (we still need to execute it)
                 if(curr.first > 0){
                     used.push_back(curr);
                     }
                     // count one interval
                     intervalCnt++;
                 }
+                // if the heap is empty and there are still tasks left to execute
+                /*
+                    A: 2 
+                    B: 1
+                    Interval	Operation	Heap	Used
+                        1	    Execute A	B:1	    A:1
+                        2	    Execute B	Empty	A:1
+                        3	    Idle	    Empty	A:1
+                */
                 else if(!used.empty()){
                     // pending tasks exists : count an idle interval
                     // since the before n intervals we cannot execute the same task again.
                     intervalCnt++;
                 }
                 // if all the tasks are executed
+                // used:  empty
+                // heap: empty 
                 else{
                     break;
                 }
             }
             // Make unfinished tasks available for the next cycle
+            // A task that was unavailable during the current cycle becomes eligible for execution again after the cycle has passed.
+            // e.g : A : 3 , n = 2
+            // first cycle: A -> _ -> _ -> available (A)
             for(auto const &task : used){
                 maxHeap.push(task);
             }
