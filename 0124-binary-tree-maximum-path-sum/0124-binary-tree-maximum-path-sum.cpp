@@ -11,33 +11,35 @@
  */
 class Solution {
 public:
-    int preorderdfs(TreeNode* root, int &maxSum){
-        // if we have reached the end return
+    int preorder(TreeNode* root, int &maxSum){
+        // if its the end return
         if(!root) return 0;
 
-        // check the maximum gain from the left subtree and right subtree
-        // only the immediate child is not enough since the tree is not a BST
-        int leftGain = max(0,preorderdfs(root->left, maxSum));
-        int rightGain = max(0,preorderdfs(root->right, maxSum));
+        // explore left and right 
+        // getting the best ones as we don't want to include any negative contributions
+        // to the global maximum
+        int left = max(0,preorder(root->left, maxSum));
+        int right = max(0,preorder(root->right, maxSum));
 
-        // calculate the maximum path sum between both the subtrees
-        // e.g 15 -> 20 -> 7, both of the children are involved, none of them are repeated so it's a valid path
-        // e.g 15 -> 20 -> -10 -> 20 -> 7 not a valid path
-        int pathSum = root->val + leftGain + rightGain;
+        // the recursive state calculates the currPathSum
+        // at each node
+        // so no need carry currSum 
+        int currPathSum = root->val + left + right;
 
-        // update the maximum sum
-        // since a valid maximum sum path can start and end between any two nodes in the tree
-        maxSum = max(pathSum, maxSum);
+        // update the maxSum;
+        maxSum = max(maxSum, currPathSum);
 
-        // return only the maximum branch between left and right
-        return root->val + max(leftGain, rightGain);
+        // every recursive function should understand where does the best answer comes from
+        // 1. root alone
+        // 2. root + best left
+        // 3. root + best right
+        // to make sure we navigate to the best path
+        // eventually leading us to the answer
+        return root->val + max(left, right);
     }
-
     int maxPathSum(TreeNode* root) {
-        // preorder
-        // at each node decide if we need to carry the previous sum or start a new sum 
         int maxSum = INT_MIN;
-        preorderdfs(root, maxSum);
-        return maxSum;
+        preorder(root, maxSum);
+        return maxSum ;
     }
 };
