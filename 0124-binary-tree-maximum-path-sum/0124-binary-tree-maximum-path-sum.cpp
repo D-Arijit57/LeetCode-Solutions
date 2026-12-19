@@ -17,13 +17,15 @@ public:
 
         // explore left and right 
         // getting the best ones as we don't want to include any negative contributions
-        // to the global maximum
+        // to the path being constructed 
         int left = max(0,postorder(root->left, maxSum));
         int right = max(0,postorder(root->right, maxSum));
 
         // the recursive state calculates the currPathSum
         // at each node
         // so no need carry currSum 
+
+        // calculate the best complete path passing through the current node
         int currPathSum = root->val + left + right;
 
         // update the maxSum;
