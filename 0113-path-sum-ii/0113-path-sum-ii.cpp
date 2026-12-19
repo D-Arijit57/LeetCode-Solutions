@@ -11,9 +11,9 @@
  */
 class Solution {
 public:
-    bool preorder(TreeNode* root, int &currSum, int targetSum, vector<int>&currPath, vector<vector<int>>&ans){
+    void preorder(TreeNode* root, int &currSum, int targetSum, vector<int>&currPath, vector<vector<int>>&ans){
         // if we have reached the end
-        if(!root) return false;
+        if(!root) return;
 
         // add the current value
         currSum += root->val;
@@ -23,26 +23,13 @@ public:
             if(currSum == targetSum){
                 // end of the path add it to the answer
                 ans.push_back(currPath);
-                // remove the current value from the currSum
-                currSum -= root->val;
-                // pop it from currPath
-                currPath.pop_back();
-                return true;
-            }
-            else{
-                currSum -= root->val;
-                currPath.pop_back();
-                return false;
             }
         }
-        bool left = preorder(root->left, currSum, targetSum, currPath, ans);
-        bool right = preorder(root->right, currSum, targetSum, currPath, ans);
-
-        bool found = left || right;
+        preorder(root->left, currSum, targetSum, currPath, ans);
+        preorder(root->right, currSum, targetSum, currPath, ans);
 
         currSum -= root->val;
         currPath.pop_back();
-        return found;
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) {
         // preoder approach
