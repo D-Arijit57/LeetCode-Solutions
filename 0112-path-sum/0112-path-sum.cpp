@@ -11,44 +11,51 @@
  */
 class Solution {
 public:
-    bool preorderDfs(TreeNode* root, int &currSum, int targetSum){
+    bool preorder(TreeNode* root, int &currSum, int targetSum){
+        // if we have reached the end return
         if(!root) return false;
 
-        // process the current node
+        // add the current value of the node to the sum
         currSum += root->val;
-        // check if it's a leaf
+        // for a node to be a leaf
+        // it shouldn't have any children
         if(!root->left && !root->right){
-            // if we have found the sum 
-            if(currSum == targetSum) return true;
-            // if the sum isn't equal then remove the value from the current sum 
-            // since we are going back 
-            // and return false
-            else{
+            if(currSum == targetSum){
+                // since we are getting back we also need to remove the current value
+                // from the sum we are carrying right now
+                currSum -= root->val;
+                return true;
+            }
+            // if the sum is not equal to the target
+            // return false
+            else {
                 currSum -= root->val;
                 return false;
             }
         }
-        // explore left
-        bool leftFound = preorderDfs(root->left, currSum, targetSum);
-        // explore right
-        bool rightFound = preorderDfs(root->right, currSum, targetSum);
+    
+        // explore left and right subtrees
+        bool left = preorder(root->left, currSum, targetSum);
+        bool right = preorder(root->right, currSum, targetSum);
 
-        bool found_or_not = leftFound || rightFound;
-        // to make sure when we explore a different path 
-        // we remove the previous node's value from the currentSum
+        // if it exists in one of the subtrees
+        bool found = left || right;
+
+        // moving back from the node 
+        // we need to remove the currentvalue from the carrying sum
         currSum -= root->val;
-        
-        // mistake during revision : if we always return false
-        // the parent might falsely capture it as the sum being not present even the path is valid
-        // so what we do is , we maintain a variable that states
-        // if the target is present in one of the subtrees or not
-        // so that the parent can keep a track of valid invalid state of sum being present in left or right subtree
-        return found_or_not;
-
+        return found;
     }
     bool hasPathSum(TreeNode* root, int targetSum) {
-        // use pre order traversal (dfs)
+        // edge case : if the tree is empty
+        if(!root) return false;
+        // preorder approach
+        // root->left->right
+        // process and add the current value 
+        // check if its the end
+        // move forward if not
+        // if it is get abck to the parent while removing the current value from it
         int currSum = 0;
-        return preorderDfs(root, currSum, targetSum);
+        return preorder(root, currSum, targetSum);
     }
 };
