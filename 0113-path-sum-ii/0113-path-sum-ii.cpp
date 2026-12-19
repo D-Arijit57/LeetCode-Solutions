@@ -11,40 +11,46 @@
  */
 class Solution {
 public:
-    void preorderdfs(TreeNode* root, vector<vector<int>>&paths, vector<int>&currPath, int &currSum, int targetSum){
-        if(!root) return;
+    bool preorder(TreeNode* root, int &currSum, int targetSum, vector<int>&currPath, vector<vector<int>>&ans){
+        // if we have reached the end
+        if(!root) return false;
 
+        // add the current value
         currSum += root->val;
         currPath.push_back(root->val);
-
+        // if its a leaf
         if(!root->left && !root->right){
             if(currSum == targetSum){
-                paths.push_back(currPath);
-                // mistake : forgot to save the state 
-                // by removing the current node's value
-                // and pop_back() from currPath
+                // end of the path add it to the answer
+                ans.push_back(currPath);
+                // remove the current value from the currSum
                 currSum -= root->val;
+                // pop it from currPath
                 currPath.pop_back();
-                return;
+                return true;
             }
             else{
                 currSum -= root->val;
                 currPath.pop_back();
-                return;
+                return false;
             }
         }
+        bool left = preorder(root->left, currSum, targetSum, currPath, ans);
+        bool right = preorder(root->right, currSum, targetSum, currPath, ans);
 
-        preorderdfs(root->left, paths, currPath, currSum, targetSum);
-        preorderdfs(root->right, paths, currPath, currSum, targetSum);
+        bool found = left || right;
 
         currSum -= root->val;
         currPath.pop_back();
-
+        return found;
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) {
-        vector<vector<int>>paths;
-        int currSum = 0; vector<int>currPath;
-        preorderdfs(root, paths, currPath, currSum, targetSum);
-        return paths;
+        // preoder approach
+        vector<vector<int>>ans;
+        vector<int>currPath;
+        int currSum = 0;
+        preorder(root, currSum, targetSum, currPath, ans);
+        return ans;
     }
+
 };
