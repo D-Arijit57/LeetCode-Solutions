@@ -11,32 +11,33 @@
  */
 class Solution {
 public:
-    void preorder(TreeNode* root, int &currSum, int targetSum, vector<int>&currPath, vector<vector<int>>&ans){
+    void preorder(TreeNode* root, int targetSum, vector<int>&currPath, vector<vector<int>>&ans){
         // if we have reached the end
         if(!root) return;
 
-        // add the current value
-        currSum += root->val;
         currPath.push_back(root->val);
+        // remove to current value from target to find out how much required
+        targetSum -= root->val;
         // if its a leaf
         if(!root->left && !root->right){
-            if(currSum == targetSum){
+            // targetSum == 0 means we have the required sum, resulting in a minus would mean we have more than requirement 
+            if(targetSum == 0){
                 // end of the path add it to the answer
                 ans.push_back(currPath);
             }
         }
-        preorder(root->left, currSum, targetSum, currPath, ans);
-        preorder(root->right, currSum, targetSum, currPath, ans);
+        preorder(root->left, targetSum, currPath, ans);
+        preorder(root->right, targetSum, currPath, ans);
 
-        currSum -= root->val;
+        // going backwards add back the targetSum
+        targetSum += root->val;
         currPath.pop_back();
     }
     vector<vector<int>> pathSum(TreeNode* root, int targetSum) {
         // preoder approach
         vector<vector<int>>ans;
         vector<int>currPath;
-        int currSum = 0;
-        preorder(root, currSum, targetSum, currPath, ans);
+        preorder(root, targetSum, currPath, ans);
         return ans;
     }
 
