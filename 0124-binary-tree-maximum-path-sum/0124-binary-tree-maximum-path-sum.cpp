@@ -11,15 +11,15 @@
  */
 class Solution {
 public:
-    int preorder(TreeNode* root, int &maxSum){
+    int postorder(TreeNode* root, int &maxSum){
         // if its the end return
         if(!root) return 0;
 
         // explore left and right 
         // getting the best ones as we don't want to include any negative contributions
         // to the global maximum
-        int left = max(0,preorder(root->left, maxSum));
-        int right = max(0,preorder(root->right, maxSum));
+        int left = max(0,postorder(root->left, maxSum));
+        int right = max(0,postorder(root->right, maxSum));
 
         // the recursive state calculates the currPathSum
         // at each node
@@ -39,7 +39,7 @@ public:
     }
     int maxPathSum(TreeNode* root) {
         int maxSum = INT_MIN;
-        preorder(root, maxSum);
+        postorder(root, maxSum);
         return maxSum ;
     }
 };
