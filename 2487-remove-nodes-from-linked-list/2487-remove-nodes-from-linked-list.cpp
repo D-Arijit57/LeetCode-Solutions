@@ -11,35 +11,33 @@
 class Solution {
 public:
     ListNode* removeNodes(ListNode* head) {
-        // if there's only one node return the head
-         if(!head->next) return head;
-        // The stack maintains a decreasing sequence of surviving node values for the processed prefix
-        // which have a greater element anywhere to its right
-        stack<ListNode*>nodeval;
+        // the problem asks to maintain a linkedlist
+        // with a monotonically decreasing order
+        stack<ListNode*>st;
         ListNode* temp = head;
+        // we are trying to maintain a monotonically decreasing stack
+        // so that the top is always the smallest compare the to elements before
         while(temp){
-            // each incoming element can cancel more than one element 
-            // so we need a while loop for checking the condition
-            // while the current element is greater than the top
-            // remove elements till the top becomes greater the than current one
-            // else push the current element
-            while(!nodeval.empty() && nodeval.top()-> val < temp->val){
-                nodeval.pop();
+            // while there are still values which are smaller than the current node's value
+            // pop
+            while(!st.empty() && st.top()->val < temp->val){
+                st.pop();
             }
-            // push the current one into the stack
-            nodeval.push(temp);
+            st.push(temp);
             temp = temp->next;
         }
-        // re-build the linkedlist
-        ListNode* prev_node = nullptr;
-        while(!nodeval.empty()){
-            ListNode* node = nodeval.top();
-            nodeval.pop();
-            node->next = prev_node;
-            prev_node = node;
+        // since stack is in reverse order the top one would be the last element in the list
+        // so make sure you assign its next to null before starting the extraction 
+        ListNode dummy(0);
+        dummy.next = nullptr;
+        // extract the values and create a new list
+        // assigning it backwards
+       while(!st.empty()){
+            auto node = st.top();
+            st.pop();
+            node->next = dummy.next;
+            dummy.next = node;
         }
-        // the new head 
-        return prev_node;
-
+        return dummy.next;
     }
 };
