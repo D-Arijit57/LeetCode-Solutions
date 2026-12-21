@@ -1,35 +1,29 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
+        // think of the matrix is a falttened array
+        // as every row and xol is sorted
+        int m = matrix.size();
+        int n = matrix[0].size();
 
-        int rows = matrix.size();
-        int cols = matrix[0].size();
+        int len = m * n;
+        int low = 0, high = len - 1;
+        while(low <= high){
+            // mid is the candidate element
+            int mid = low + (high - low ) /2;
 
-        // Instead of binary searching each row, treat the entire matrix as a
-        // virtually flattened sorted array of size (rows * cols).
-        int low = 0;
-        int high = rows * cols - 1;
+            // division helps to find which row is it
+            // as we are counting complete groups
+            int curr_row = mid /  n;
+            // modulo helps to find the current col
+            int curr_col = mid % n;
 
-        while (low <= high) {
-
-            // 'mid' represents the candidate's index in the virtual 1D array.
-            int mid = low + (high - low) / 2;
-
-            // Convert the global (flattened) index back into matrix coordinates.
-            // Division tells us how many complete rows have been crossed,
-            // which gives the row containing the element.
-            int curr_row = mid / cols;
-
-            // Modulo converts the global index into a local column index.
-            // It measures the offset from the beginning of the current row,
-            // effectively resetting each row's indexing to start from 0.
-            int curr_col = mid % cols;
-            if (matrix[curr_row][curr_col] > target) high = mid - 1;
-            else if (matrix[curr_row][curr_col] < target) low = mid + 1;
-            else
-                return true;
+            if(matrix[curr_row][curr_col] == target) return true;
+            if(matrix[curr_row][curr_col] > target){
+                high = mid - 1;
+            }
+            else low = mid + 1;
         }
-
         return false;
     }
 };
