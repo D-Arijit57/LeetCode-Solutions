@@ -3,8 +3,8 @@ public:
     int lengthOfLastWord(string s) {
         if(s.empty()) return 0;
         int cntLen = 0;
-        // skip trailing spaces
         int i = s.size() - 1;
+        // skip trailing spaces
         while(i >= 0 && s[i] == ' '){
             i--;
         }
