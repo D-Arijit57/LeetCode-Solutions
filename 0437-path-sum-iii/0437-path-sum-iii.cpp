@@ -50,6 +50,7 @@ public:
         // missing this would make the state of the map invalid
         freq[0] = 1;
         int cnt = 0;
+        // use a long long or else it might cause an integer overflow due to constraint
         long long currSum = 0;
         // unlike maximum path sum we have to check all the paths
         // using a preorder as we have to process the node first and check
