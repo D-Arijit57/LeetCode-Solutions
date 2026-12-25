@@ -210,6 +210,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0058-length-of-last-word](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [0257-binary-tree-paths](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -493,6 +494,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
@@ -525,6 +527,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
@@ -558,6 +561,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0437-path-sum-iii](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
@@ -662,6 +666,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 ## Bucket Sort
 |  |
 | ------- |
