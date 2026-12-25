@@ -21,12 +21,10 @@ public:
         if(!root->left && !root->right){
             // make sure to remove the current node
             // before going back
-            string temp = "";
-            for(int i = 0 ; i < currPath.size() ; i++){
-                temp += to_string(currPath[i]) + "->";
+            string temp = to_string(currPath[0]);
+            for(int i = 1; i < currPath.size() ; i++){
+                temp += "->" + to_string(currPath[i]);
             }
-            temp.pop_back();
-            temp.pop_back();
             // push the path string into the string list
             ans.push_back(temp);
             // before returning back make sure to remove 
