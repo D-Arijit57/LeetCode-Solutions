@@ -11,29 +11,31 @@
  */
 class Solution {
 public:
-    void inorderDFS(TreeNode* root, int &ans, int k, int &cnt){
-        if(root == nullptr) return; 
+    void inorder(TreeNode* root, vector<int>&nodes){
+        // if you have reached the end return
+        if(!root) return;
 
-        // go left
-        inorderDFS(root->left, ans, k, cnt);
-
-        // process the current node
-        cnt++;
-        if(cnt == k) {
-            ans = root->val;
-            return;
-        }
-
-        // go right
-        inorderDFS(root->right,ans, k , cnt);
-
+        // explore left
+        inorder(root->left, nodes);
+        // process current node
+        nodes.push_back(root->val);
+        // explore right
+        inorder(root->right, nodes);
     }
     int kthSmallest(TreeNode* root, int k) {
-        // because of the BST property : everything in left subtree  < root < everything in right subtree
-        // the inorder of a BST produces strictly increasing sequence of the node values
-        vector<int>order;
-        int ans = 0, cnt = 0;
-        inorderDFS(root, ans, k, cnt);
-        return ans;
-    }
+        // edge case : if the tree is empty
+        if(!root) return -1;
+        // inorder sequence represents a monotonic sequence of the tree nodes
+        // as in BST left < root < right
+        // inorder : left -> root -> right
+        vector<int>nodes;
+        inorder(root, nodes);
+        int ans = 0;
+
+       for(int i = 0 ; i <= k - 1 ; i++){
+        ans = nodes[i];
+       }
+       return ans;
+       
+    }  
 };
