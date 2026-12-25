@@ -57,6 +57,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0704-binary-search](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0853-car-fleet) |
@@ -244,6 +245,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [3612-process-string-with-special-operations-i](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
@@ -388,6 +390,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [0402-remove-k-digits](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0735-asteroid-collision](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0853-car-fleet) |
