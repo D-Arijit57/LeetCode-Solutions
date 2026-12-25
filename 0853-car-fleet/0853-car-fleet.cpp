@@ -14,20 +14,19 @@ public:
         // sort the list in descending order
         sort(carDist.begin(), carDist.end(), greater<pair<int,int>>());
 
-        // stack's top represents time to reach the target (monotonically decreasing stack)
         // target - position = distance
         // distance / speed = time
         // A car close to the destination can influence the car behind it
-        stack<double>st;
         int cntFleet = 0;
+        double lastTime = 0;
         for(auto const& car : carDist){
             double currTime = findTimeRequired(car.first, car.second, target);
 
-            // if currTime > st.top(); 
+            // if currTime > lastTime; 
             // means this car cannot catch up to the older fleet
             // so start a new one
-            if(st.empty() || currTime > st.top()){
-                st.push(currTime);
+            if(currTime > lastTime){
+                lastTime = currTime;
                 cntFleet++;
             }
             // we don't need to update the older entries
