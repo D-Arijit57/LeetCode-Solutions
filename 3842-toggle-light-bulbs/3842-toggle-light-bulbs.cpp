@@ -7,7 +7,7 @@ public:
         int n = bulbs.size();
         // initial values are false
         // so we can use a hashmap
-        // if we haven't seen them twice they, the values stay
+        // if we haven't seen them even times, the values stay
         // otherwise they need to be removed
 
         // every element should have odd frequency
