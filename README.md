@@ -231,6 +231,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3612-process-string-with-special-operations-i](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3797-design-spreadsheet](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3797-design-spreadsheet) |
+| [3894-traffic-signal-color](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -253,6 +254,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [1929-concatenation-of-array](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [3612-process-string-with-special-operations-i](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -434,6 +436,7 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 | [1248-count-number-of-nice-subarrays](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [3536-maximum-product-of-two-digits](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
