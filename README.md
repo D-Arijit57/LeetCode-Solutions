@@ -711,4 +711,8 @@ Here's my Collection of Leetcode solutions for reference while solving leetcode 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/D-Arijit57/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
