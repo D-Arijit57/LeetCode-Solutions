@@ -1,0 +1,21 @@
+// The API isBadVersion is defined for you.
+// bool isBadVersion(int version);
+
+class Solution {
+public:
+    int firstBadVersion(int n) {
+        // one bad version causes all the next ones to be bad
+        // monotonicity
+        // TTTTFFFFFF
+        // find the lower bound
+        int low = 1, high = n;
+        while(low < high){
+            int mid = low + (high - low) / 2;
+            if (isBadVersion(mid)) {
+                high = mid;
+            }
+            else low = mid + 1;
+        }
+        return low;
+    }
+};
