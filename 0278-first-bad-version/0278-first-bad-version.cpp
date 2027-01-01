@@ -6,7 +6,7 @@ public:
     int firstBadVersion(int n) {
         // one bad version causes all the next ones to be bad
         // monotonicity
-        // TTTTFFFFFF
+        // FFFFFFTTTTTTTT
         // find the lower bound
         int low = 1, high = n;
         while(low < high){
